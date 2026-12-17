@@ -1,0 +1,19 @@
+# Proprietary factory firmware dumps & unpacked files (DO NOT COMMIT!)
+lfi_raw.bin
+lfi_out.bin
+brec.bin
+mbrec.bin
+atj2127_ram_256k.bin
+unpacked/
+
+# External reference repo (clone separately)
+actions_flash/
+
+# Build artifacts & caches
+*.elf
+*.bin
+*.o
+*.exe
+*.pdb
+__pycache__/
+*.pyc
